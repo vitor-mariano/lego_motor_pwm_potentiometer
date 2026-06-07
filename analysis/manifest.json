@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "project": "lego_motor_pwm_potentiometer.kicad_pro",
+  "current": "2026-06-05_1451",
+  "runs": {
+    "2026-05-30_1217": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:330faa60b5666fa06cd10ea4abaa3285606f51a67a846130456aa3c378c79dc8"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-30T12:17:13-03:00",
+      "pinned": false
+    },
+    "2026-05-30_1822": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:60a5a026613d28498428c8679a71910b8fec0c3f420c029306a37d078c420e7e"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-30T18:22:34-03:00",
+      "pinned": false
+    },
+    "2026-05-30_1932": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:f93cb53e1858ed978c7f237f2b8c5991891cf164e1f654083f22135eabbf5596"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-30T21:58:16-03:00",
+      "pinned": false
+    },
+    "2026-05-30_2258": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:00c79846943db2d2c106f14467f10610d97d7087735c70667045cd9f7dcb596d"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-31T12:26:25-03:00",
+      "pinned": false
+    },
+    "2026-05-31_1710": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:06233abe34ee9dca163f2bde80945057e2e2910b5e21f38cd96db5232e3f1a4d"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-31T17:27:58-03:00",
+      "pinned": false
+    },
+    "2026-05-31_1736": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:50798a45f6ee0336fe144fa2cadbcd23331ecf342d09e417e26dad1958c2b38e"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-31T17:36:42-03:00",
+      "pinned": false
+    },
+    "2026-05-31_2304": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:536566f4b007a694d84af8189689090be78ae06dd142b775a1e1a491b1f40208"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-31T23:04:14-03:00",
+      "pinned": false
+    },
+    "2026-05-31_2323": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:dc285a917e15184a147b3ceb508072f775577d742259f5d1c57211766af7e2da"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-05-31T23:29:47-03:00",
+      "pinned": false
+    },
+    "2026-06-05_1451": {
+      "source_hashes": {
+        "lego_motor_pwm_potentiometer.kicad_sch": "sha256:8776c84ecd5e8f89b94d5351169cb3bc06441481e281f42dc43e0cad8ddb815d"
+      },
+      "outputs": {
+        "schematic": "schematic.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py lego_motor_pwm_potentiometer.kicad_sch"
+      },
+      "generated": "2026-06-05T14:51:15-03:00",
+      "pinned": false
+    }
+  }
+}
